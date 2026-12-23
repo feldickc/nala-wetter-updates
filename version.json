@@ -1,9 +1,9 @@
 {
   "note": "Stellplatzdaten © OpenStreetMap-Mitwirkende, ODbL 1.0 (openstreetmap.org/copyright)",
-  "fw": 8,
+  "fw": 9,
   "fw_url": "https://raw.githubusercontent.com/feldickc/nala-wetter-updates/main/firmware.bin",
-  "fw_size": 2111968,
-  "fw_sha256": "e71cb8b2b565763278dc01a4c1fd3217f00f4cfebdb9fafccb9485ea14b1766e",
+  "fw_size": 2112016,
+  "fw_sha256": "d2ce24d6cd5eb03b646b3e4607078d5693dbedcd252195b1b700654ea6b4a005",
   "sites": 2,
   "sites_url": "https://raw.githubusercontent.com/feldickc/nala-wetter-updates/main/sites.tsv",
   "sites_size": 543085,
